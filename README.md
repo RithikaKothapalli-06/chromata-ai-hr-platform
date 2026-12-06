@@ -112,3 +112,15 @@ Chromata was developed as part of professional AI engineering work at Lakarya.
 This repository documents the project's engineering approach, architectural considerations and potential research directions.
 
 It does not include proprietary application code, internal employee information, database records, credentials or company-specific configurations.
+
+
+## Key Achievements
+
+- Developed an AI-powered HR assistant supporting recruitment workflows and employee information retrieval.
+- Integrated LLM-based interactions with PostgreSQL-backed enterprise information.
+- Worked on database schema design and Row-Level Security testing for multi-tenant data isolation.
+- Established a Docker-based local development environment.
+- Evaluated background processing approaches, including Celery and FastAPI BackgroundTasks.
+- Explored infrastructure considerations for Azure deployment.
+- Gained practical experience combining conversational AI, enterprise data management and multi-tenant application architecture.
+
